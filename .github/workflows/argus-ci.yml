@@ -26,13 +26,13 @@ jobs:
             -f "Advanced/2. Project Argus/v2/dockerfile" \
             -t argus:v2-ci \
             "Advanced/2. Project Argus/v2"
-
+      
       - name: Validate Python syntax
         run: |
           docker run --rm \
             --entrypoint python \
             argus:v2-ci \
-            -m compileall -q /app
+            -c "import pathlib; files = list(pathlib.Path('/app').rglob('*.py')); [compile(f.read_text(), str(f), 'exec') for f in files]; print(f'Successfully validated {len(files)} Python files')"
 
       - name: CI completed
         run: echo "Argus v2 CI completed successfully"
