@@ -1,1 +1,39 @@
+name: Argus v2 - Continuous Integration
+
+on:
+  push:
+    paths:
+      - 'Advanced/2. Project Argus/v2/**'
+      - '.github/workflows/argus-ci.yml'
+  pull_request:
+    paths:
+      - 'Advanced/2. Project Argus/v2/**'
+      - '.github/workflows/argus-ci.yml'
+  workflow_dispatch:
+
+jobs:
+  build-and-validate:
+    name: Build and validate Docker image
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Docker image
+        run: |
+          docker build \
+            -f "Advanced/2. Project Argus/v2/dockerfile" \
+            -t argus:v2-ci \
+            "Advanced/2. Project Argus/v2"
+
+      - name: Validate Python syntax
+        run: |
+          docker run --rm \
+            --entrypoint python \
+            argus:v2-ci \
+            -m compileall -q /app
+
+      - name: CI completed
+        run: echo "Argus v2 CI completed successfully"
 
