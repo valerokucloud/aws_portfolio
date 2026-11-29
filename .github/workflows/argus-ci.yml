@@ -1,7 +1,10 @@
-name: Argus v2 - Continuous Integration
+
+name: Argus v2 - CI/CD to ECR
 
 on:
   push:
+    branches:
+      - main
     paths:
       - 'Advanced/2. Project Argus/v2/**'
       - '.github/workflows/argus-ci.yml'
@@ -11,9 +14,18 @@ on:
       - '.github/workflows/argus-ci.yml'
   workflow_dispatch:
 
+permissions:
+  id-token: write
+  contents: read
+
+env:
+  AWS_REGION: eu-south-2
+  AWS_ACCOUNT_ID: '277140629979'
+  ECR_REPOSITORY: argus
+
 jobs:
-  build-and-validate:
-    name: Build and validate Docker image
+  build-and-publish:
+    name: Build, validate and publish Argus v2
     runs-on: ubuntu-latest
 
     steps:
@@ -26,7 +38,7 @@ jobs:
             -f "Advanced/2. Project Argus/v2/dockerfile" \
             -t argus:v2-ci \
             "Advanced/2. Project Argus/v2"
-      
+
       - name: Validate Python syntax
         run: |
           docker run --rm \
@@ -34,6 +46,30 @@ jobs:
             argus:v2-ci \
             -c "import pathlib; files = list(pathlib.Path('/app').rglob('*.py')); [compile(f.read_text(), str(f), 'exec') for f in files]; print(f'Successfully validated {len(files)} Python files')"
 
-      - name: CI completed
-        run: echo "Argus v2 CI completed successfully"
+      - name: Configure AWS credentials
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          role-to-assume: ${{ secrets.AWS_ROLE_TO_ASSUME }}
+          aws-region: ${{ env.AWS_REGION }}
 
+      - name: Login to Amazon ECR
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          aws ecr get-login-password --region "$AWS_REGION" | \
+            docker login --username AWS --password-stdin \
+            "$AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com"
+
+      - name: Publish Docker image to ECR
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          ECR_REGISTRY="$AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com"
+
+          docker tag argus:v2-ci "$ECR_REGISTRY/$ECR_REPOSITORY:latest"
+          docker tag argus:v2-ci "$ECR_REGISTRY/$ECR_REPOSITORY:$GITHUB_SHA"
+
+          docker push "$ECR_REGISTRY/$ECR_REPOSITORY:latest"
+          docker push "$ECR_REGISTRY/$ECR_REPOSITORY:$GITHUB_SHA"
+
+      - name: CI/CD completed
+        run: echo "Argus v2 validation and pipeline completed successfully"
