@@ -82,7 +82,7 @@ jobs:
 
     steps:
       - name: Verify local configuration
-        shell: pwsh
+        shell: powershell
         run: |
           $envFile = 'C:\Terraform\WORKSPACE\Proyectos Github\Advanced\2. Project Argus\v2\.env'
           $awsCredentials = "$env:USERPROFILE\.aws"
@@ -98,7 +98,7 @@ jobs:
           docker info --format '{{.OSType}}'
 
       - name: Login to Amazon ECR
-        shell: pwsh
+        shell: powershell
         run: |
           $registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"
 
@@ -110,7 +110,7 @@ jobs:
           }
 
       - name: Pull published image
-        shell: pwsh
+        shell: powershell
         run: |
           $registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"
           $image = "$registry/$env:ECR_REPOSITORY:$env:GITHUB_SHA"
@@ -122,7 +122,7 @@ jobs:
           }
 
       - name: Replace local Argus container
-        shell: pwsh
+        shell: powershell
         run: |
           $registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"
           $image = "$registry/$env:ECR_REPOSITORY:$env:GITHUB_SHA"
@@ -154,7 +154,7 @@ jobs:
           }
 
       - name: Verify Argus deployment
-        shell: pwsh
+        shell: powershell
         run: |
           Start-Sleep -Seconds 5
 
