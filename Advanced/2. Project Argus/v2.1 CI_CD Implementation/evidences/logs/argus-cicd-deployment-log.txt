@@ -1,0 +1,1001 @@
+﻿Build, validate and publish Argus v2	UNKNOWN STEP	´╗┐2026-12-02T09:42:54.1841400Z Current runner version: '2.338.2'
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1857771Z ##[group]Runner Image Provisioner
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1858429Z Hosted Compute Agent
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1858853Z Version: 20261111.635
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1859349Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1859931Z Build Date: 2026-11-11T01:49:01Z
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1860437Z Worker ID: {656a7968-f030-4d06-91d3-d6c107c8a524}
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1860963Z Region: us-west-2
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1861372Z Cloud: AWS
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1861797Z ##[endgroup]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1862962Z ##[group]Operating System
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1863476Z Ubuntu
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1863864Z 26.04.1
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1864243Z LTS
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1864638Z ##[endgroup]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1865056Z ##[group]Runner Image
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1865738Z Image: ubuntu-26.04
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1866162Z Version: 20261122.9.1
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1867083Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1868254Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1868952Z ##[endgroup]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1869772Z ##[group]GITHUB_TOKEN Permissions
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1871353Z Contents: read
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1871791Z Metadata: read
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1872210Z ##[endgroup]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1874314Z Secret source: Actions
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1874974Z Cache mode: write
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.1875614Z Prepare workflow directory
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.2135267Z Prepare all required actions
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.2170532Z Getting action download info
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:54.6525903Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:55.6180768Z Download action repository 'aws-actions/configure-aws-credentials@v4' (SHA:7474bc4690e29a8392af63c5b98e7449536d5c3a)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.0273707Z Complete job name: Build, validate and publish Argus v2
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1006778Z ##[group]Run actions/checkout@v4
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1008016Z with:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1008855Z   repository: valerokucloud/aws_portfolio
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1015601Z   token: ***
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1016445Z   ssh-strict: true
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1017235Z   ssh-user: git
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1018056Z   persist-credentials: true
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1018946Z   clean: true
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1019765Z   sparse-checkout-cone-mode: true
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1020724Z   fetch-depth: 1
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1021503Z   fetch-tags: false
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1022318Z   show-progress: true
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1023299Z   lfs: false
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1024049Z   submodules: false
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1024909Z   set-safe-directory: true
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1025814Z   allow-unsafe-pr-checkout: false
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1026931Z env:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1027685Z   AWS_REGION: eu-south-2
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1028550Z   AWS_ACCOUNT_ID: 277140629979
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1029472Z   ECR_REPOSITORY: argus
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:56.1030360Z ##[endgroup]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.3774032Z Syncing repository: valerokucloud/aws_portfolio
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.3775754Z ##[group]Getting Git version info
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.3776435Z Working directory is '/home/runner/work/aws_portfolio/aws_portfolio'
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.3777276Z [command]/usr/bin/git version
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.3778721Z git version 2.56.1
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.3793732Z ##[endgroup]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.3803007Z Temporarily overriding HOME='/home/runner/work/_temp/f326b863-ec3f-4c88-b513-60bb988148f2' before making global git config changes
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.3804002Z Adding repository directory to the temporary git global config as a safe directory
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.3806501Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/aws_portfolio/aws_portfolio
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.4338834Z Deleting the contents of '/home/runner/work/aws_portfolio/aws_portfolio'
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.4346461Z ##[group]Initializing the repository
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.4349644Z [command]/usr/bin/git init /home/runner/work/aws_portfolio/aws_portfolio
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5263892Z hint: Using 'master' as the name for the initial branch. This default branch name
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5264457Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5265144Z hint: to use in all of your new repositories, which will suppress this warning,
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5265559Z hint: call:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5265851Z hint:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5266198Z hint: 	git config --global init.defaultBranch <name>
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5266533Z hint:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5266902Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5267399Z hint: 'development'. The just-created branch can be renamed via this command:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5267796Z hint:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5268059Z hint: 	git branch -m <name>
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5268333Z hint:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5268760Z hint: Disable this message with "git config set advice.defaultBranchName false"
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5301789Z Initialized empty Git repository in /home/runner/work/aws_portfolio/aws_portfolio/.git/
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5308799Z [command]/usr/bin/git remote add origin https://github.com/valerokucloud/aws_portfolio
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5368757Z ##[endgroup]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5369279Z ##[group]Disabling automatic garbage collection
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5371145Z [command]/usr/bin/git config --local gc.auto 0
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5391931Z ##[endgroup]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5392373Z ##[group]Setting up auth
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5396947Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.5418038Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.9264328Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.9285114Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.9456730Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.9477930Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.9647929Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.9670764Z ##[endgroup]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.9671280Z ##[group]Fetching the repository
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:58.9676983Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +dadae4965f767703921b0e6f2f4f08c8ea94be26:refs/remotes/origin/main
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.5989968Z From https://github.com/valerokucloud/aws_portfolio
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.5990551Z  * [new ref]         dadae4965f767703921b0e6f2f4f08c8ea94be26 -> origin/main
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.5997804Z ##[endgroup]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.5998379Z ##[group]Determining the checkout info
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.5998855Z ##[endgroup]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.6047997Z [command]/usr/bin/git sparse-checkout disable
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.6057143Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.6069949Z ##[group]Checking out the ref
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.6089074Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.6179027Z Switched to a new branch 'main'
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.6188143Z branch 'main' set up to track 'origin/main'.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.6193130Z ##[endgroup]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.6231471Z [command]/usr/bin/git log -1 --format=%H
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.6247725Z dadae4965f767703921b0e6f2f4f08c8ea94be26
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.6397259Z ##[group]Run docker build \
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.6397645Z ^[[36;1mdocker build \^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.6398129Z ^[[36;1m  -f "Advanced/2. Project Argus/v2/dockerfile" \^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.6398422Z ^[[36;1m  -t argus:v2-ci \^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.6398711Z ^[[36;1m  "Advanced/2. Project Argus/v2"^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.8297049Z shell: /usr/bin/bash -e {0}
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.8297445Z env:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.8297705Z   AWS_REGION: eu-south-2
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.8297956Z   AWS_ACCOUNT_ID: 277140629979
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.8298266Z   ECR_REPOSITORY: argus
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:42:59.8298495Z ##[endgroup]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:04.7026031Z #0 building with "default" instance using docker driver
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:04.7026316Z 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:04.7026433Z #1 [internal] load build definition from dockerfile
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:04.7026955Z #1 transferring dockerfile: 910B done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:04.9144034Z #1 DONE 0.0s
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:04.9144181Z 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:04.9145312Z #2 [internal] load metadata for docker.io/library/python:3.14-slim
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:04.9145756Z #2 ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:04.9145993Z 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:04.9146207Z #3 [auth] library/python:pull token for registry-1.docker.io
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:04.9146619Z #3 DONE 0.0s
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.0643036Z 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.0643820Z #2 [internal] load metadata for docker.io/library/python:3.14-slim
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.3865831Z #2 DONE 0.8s
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.4989777Z 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.4990163Z #4 [internal] load .dockerignore
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.4990731Z #4 transferring context: 310B done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.4991145Z #4 DONE 0.0s
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.4991281Z 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.4991456Z #5 [internal] load build context
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.4991779Z #5 transferring context: 15.00kB done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.4992057Z #5 DONE 0.0s
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.4992223Z 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.4992904Z #6 [1/7] FROM docker.io/library/python:3.14-slim@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.4993859Z #6 resolve docker.io/library/python:3.14-slim@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604 done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.4994645Z #6 sha256:4289ee8df4149e63b933624a15a0fc974f19ec722dd6ea21a34e6a0392c18473 248B / 248B 0.1s done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.6478265Z #6 sha256:d8ff2d157126a8e681573358b140ea5a7f87ec9f16bf8ac9d161d9c706d77254 12.41MB / 12.41MB 0.2s done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.6479251Z #6 sha256:80b9c2d0e69f63ff2bf7683eec5ca8d9776a0cf48d3a83ab45b0241803bc0ef5 0B / 1.29MB 0.2s
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.6480316Z #6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0B / 29.84MB 0.2s
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.8962867Z #6 sha256:80b9c2d0e69f63ff2bf7683eec5ca8d9776a0cf48d3a83ab45b0241803bc0ef5 1.29MB / 1.29MB 0.2s done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.8963752Z #6 sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 29.84MB / 29.84MB 0.3s done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:05.8964468Z #6 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.1569902Z #6 extracting sha256:40748add9f4f6f944f334cbfc286590d6e93f60fb06f6ee7ffa1b894080ad861 0.4s done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.1570593Z #6 DONE 0.8s
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.3393220Z 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.3394315Z #6 [1/7] FROM docker.io/library/python:3.14-slim@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.3394951Z #6 extracting sha256:80b9c2d0e69f63ff2bf7683eec5ca8d9776a0cf48d3a83ab45b0241803bc0ef5 0.0s done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.3395560Z #6 extracting sha256:d8ff2d157126a8e681573358b140ea5a7f87ec9f16bf8ac9d161d9c706d77254
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.3604087Z #6 extracting sha256:d8ff2d157126a8e681573358b140ea5a7f87ec9f16bf8ac9d161d9c706d77254 0.2s done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.3604617Z #6 DONE 1.0s
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.5145631Z 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.5146592Z #6 [1/7] FROM docker.io/library/python:3.14-slim@sha256:f57c4c23b985d95deea5bc5249e2f9c8a512b4cc9d5d3fd31900cbd2f5f0a604
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.5147497Z #6 extracting sha256:4289ee8df4149e63b933624a15a0fc974f19ec722dd6ea21a34e6a0392c18473 done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.5148232Z #6 DONE 1.0s
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.5148409Z 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.5148923Z #7 [2/7] RUN apt-get update &&     apt-get install -y         libgl1         libglib2.0-0         libsm6         libxext6         libxrender1         libxcb1 &&     rm -rf /var/lib/apt/lists/*
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.5211479Z #7 0.157 Hit:1 http://deb.debian.org/debian trixie InRelease
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.6354282Z #7 0.162 Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.6355082Z #7 0.181 Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.6355720Z #7 0.193 Get:4 http://deb.debian.org/debian trixie/main amd64 Packages [9679 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.6356338Z #7 0.271 Get:5 http://deb.debian.org/debian trixie-updates/main amd64 Packages [1108 B]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:06.7961281Z #7 0.281 Get:6 http://deb.debian.org/debian-security trixie-security/main amd64 Packages [313 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:07.2168869Z #7 0.853 Fetched 10.1 MB in 1s (13.8 MB/s)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:07.5850571Z #7 0.853 Reading package lists...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:07.9545069Z #7 1.233 Reading package lists...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.1574920Z #7 1.598 Building dependency tree...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.1575419Z #7 1.669 Reading state information...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.1575739Z #7 1.793 The following additional packages will be installed:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.1576315Z #7 1.793   libatomic1 libdrm-amdgpu1 libdrm-common libdrm-intel1 libdrm2 libedit2
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.3120387Z #7 1.793   libelf1t64 libexpat1 libgbm1 libgl1-mesa-dri libglib2.0-data libglvnd0
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.3121137Z #7 1.794   libglx-mesa0 libglx0 libice6 libllvm19 libpciaccess0 libsensors-config
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.3122035Z #7 1.794   libsensors5 libvulkan1 libwayland-client0 libwayland-server0 libx11-6
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.3122923Z #7 1.794   libx11-data libx11-xcb1 libxau6 libxcb-dri3-0 libxcb-glx0 libxcb-present0
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.3123689Z #7 1.794   libxcb-randr0 libxcb-shm0 libxcb-sync1 libxcb-xfixes0 libxdmcp6 libxml2
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.3124473Z #7 1.794   libxshmfence1 libxxf86vm1 libz3-4 mesa-libgallium mesa-vulkan-drivers
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.3125082Z #7 1.794   shared-mime-info x11-common xdg-user-dirs
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.3125562Z #7 1.795 Suggested packages:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.3125994Z #7 1.795   low-memory-monitor pciutils lm-sensors
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.3465822Z #7 1.982 The following NEW packages will be installed:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.3466650Z #7 1.982   libatomic1 libdrm-amdgpu1 libdrm-common libdrm-intel1 libdrm2 libedit2
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.3467337Z #7 1.982   libelf1t64 libexpat1 libgbm1 libgl1 libgl1-mesa-dri libglib2.0-0t64
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.3468052Z #7 1.982   libglib2.0-data libglvnd0 libglx-mesa0 libglx0 libice6 libllvm19
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4685030Z #7 1.983   libpciaccess0 libsensors-config libsensors5 libsm6 libvulkan1
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4685914Z #7 1.983   libwayland-client0 libwayland-server0 libx11-6 libx11-data libx11-xcb1
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4686664Z #7 1.983   libxau6 libxcb-dri3-0 libxcb-glx0 libxcb-present0 libxcb-randr0 libxcb-shm0
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4687360Z #7 1.983   libxcb-sync1 libxcb-xfixes0 libxcb1 libxdmcp6 libxext6 libxml2 libxrender1
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4688029Z #7 1.983   libxshmfence1 libxxf86vm1 libz3-4 mesa-libgallium mesa-vulkan-drivers
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4688635Z #7 1.983   shared-mime-info x11-common xdg-user-dirs
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4689656Z #7 2.017 0 upgraded, 49 newly installed, 0 to remove and 3 not upgraded.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4690161Z #7 2.017 Need to get 66.7 MB of archives.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4690818Z #7 2.017 After this operation, 317 MB of additional disk space will be used.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4691945Z #7 2.017 Get:1 http://deb.debian.org/debian trixie/main amd64 libexpat1 amd64 2.9.0-1~deb13u1 [126 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4692923Z #7 2.040 Get:2 http://deb.debian.org/debian trixie/main amd64 libatomic1 amd64 14.2.0-19 [9308 B]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4694031Z #7 2.040 Get:3 http://deb.debian.org/debian trixie/main amd64 libdrm-common all 2.4.124-2 [8288 B]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4695507Z #7 2.041 Get:4 http://deb.debian.org/debian trixie/main amd64 libdrm2 amd64 2.4.124-2 [39.0 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4696392Z #7 2.042 Get:5 http://deb.debian.org/debian trixie/main amd64 libdrm-amdgpu1 amd64 2.4.124-2 [22.6 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4697829Z #7 2.043 Get:6 http://deb.debian.org/debian trixie/main amd64 libpciaccess0 amd64 0.17-3+b3 [51.9 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4698431Z #7 2.044 Get:7 http://deb.debian.org/debian trixie/main amd64 libdrm-intel1 amd64 2.4.124-2 [64.1 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4698986Z #7 2.050 Get:8 http://deb.debian.org/debian trixie/main amd64 libedit2 amd64 3.1-20250104-1 [93.8 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4699478Z #7 2.051 Get:9 http://deb.debian.org/debian trixie/main amd64 libelf1t64 amd64 0.192-4 [189 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4700040Z #7 2.054 Get:10 http://deb.debian.org/debian trixie/main amd64 libwayland-server0 amd64 1.23.1-3 [34.4 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4700611Z #7 2.057 Get:11 http://deb.debian.org/debian trixie/main amd64 libxml2 amd64 2.12.7+dfsg+really2.9.14-2.1+deb13u3 [700 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4701144Z #7 2.066 Get:12 http://deb.debian.org/debian trixie/main amd64 libz3-4 amd64 4.13.3-1 [8560 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.4701662Z #7 2.104 Get:13 http://deb.debian.org/debian trixie/main amd64 libllvm19 amd64 1:19.1.7-3+b1 [26.0 MB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.5691290Z #7 2.186 Get:14 http://deb.debian.org/debian trixie/main amd64 libsensors-config all 1:3.6.2-2 [16.2 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.5691884Z #7 2.186 Get:15 http://deb.debian.org/debian trixie/main amd64 libsensors5 amd64 1:3.6.2-2 [37.5 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.5692375Z #7 2.187 Get:16 http://deb.debian.org/debian trixie/main amd64 libxau6 amd64 1:1.0.11-1 [20.4 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.5693095Z #7 2.187 Get:17 http://deb.debian.org/debian trixie/main amd64 libxdmcp6 amd64 1:1.1.5-1 [27.8 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.5693569Z #7 2.187 Get:18 http://deb.debian.org/debian trixie/main amd64 libxcb1 amd64 1.17.0-2+b1 [144 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.5694086Z #7 2.188 Get:19 http://deb.debian.org/debian trixie/main amd64 libx11-data all 2:1.8.12-1 [343 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.5694751Z #7 2.189 Get:20 http://deb.debian.org/debian trixie/main amd64 libx11-6 amd64 2:1.8.12-1 [815 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.5695287Z #7 2.191 Get:21 http://deb.debian.org/debian trixie/main amd64 libx11-xcb1 amd64 2:1.8.12-1 [247 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.5696421Z #7 2.192 Get:22 http://deb.debian.org/debian trixie/main amd64 libxcb-dri3-0 amd64 1.17.0-2+b1 [107 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.5697620Z #7 2.196 Get:23 http://deb.debian.org/debian trixie/main amd64 libxcb-present0 amd64 1.17.0-2+b1 [106 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.5698290Z #7 2.205 Get:24 http://deb.debian.org/debian trixie/main amd64 libxcb-randr0 amd64 1.17.0-2+b1 [117 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7424686Z #7 2.206 Get:25 http://deb.debian.org/debian trixie/main amd64 libxcb-sync1 amd64 1.17.0-2+b1 [109 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7425356Z #7 2.207 Get:26 http://deb.debian.org/debian trixie/main amd64 libxcb-xfixes0 amd64 1.17.0-2+b1 [109 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7425949Z #7 2.207 Get:27 http://deb.debian.org/debian trixie/main amd64 libxshmfence1 amd64 1.3.3-1 [10.9 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7426470Z #7 2.208 Get:28 http://deb.debian.org/debian trixie/main amd64 mesa-libgallium amd64 25.0.7-2+deb13u1 [9630 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7427058Z #7 2.234 Get:29 http://deb.debian.org/debian trixie/main amd64 libgbm1 amd64 25.0.7-2+deb13u1 [44.6 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7427597Z #7 2.234 Get:30 http://deb.debian.org/debian trixie/main amd64 libglvnd0 amd64 1.7.0-1+b2 [52.0 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7428106Z #7 2.234 Get:31 http://deb.debian.org/debian trixie/main amd64 libxcb-glx0 amd64 1.17.0-2+b1 [122 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7428594Z #7 2.235 Get:32 http://deb.debian.org/debian trixie/main amd64 libxcb-shm0 amd64 1.17.0-2+b1 [105 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7429088Z #7 2.235 Get:33 http://deb.debian.org/debian trixie/main amd64 libxext6 amd64 2:1.3.4-1+b3 [50.4 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7429576Z #7 2.236 Get:34 http://deb.debian.org/debian trixie/main amd64 libxxf86vm1 amd64 1:1.1.4-1+b4 [19.3 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7430487Z #7 2.236 Get:35 http://deb.debian.org/debian trixie/main amd64 libvulkan1 amd64 1.4.309.0-1 [130 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7431460Z #7 2.237 Get:36 http://deb.debian.org/debian trixie/main amd64 libgl1-mesa-dri amd64 25.0.7-2+deb13u1 [46.2 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7432428Z #7 2.237 Get:37 http://deb.debian.org/debian trixie/main amd64 libglx-mesa0 amd64 25.0.7-2+deb13u1 [143 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7433293Z #7 2.244 Get:38 http://deb.debian.org/debian trixie/main amd64 libglx0 amd64 1.7.0-1+b2 [34.9 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7433789Z #7 2.253 Get:39 http://deb.debian.org/debian trixie/main amd64 libgl1 amd64 1.7.0-1+b2 [89.5 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7434365Z #7 2.254 Get:40 http://deb.debian.org/debian trixie/main amd64 libglib2.0-0t64 amd64 2.84.4-3~deb13u5 [1521 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7434896Z #7 2.259 Get:41 http://deb.debian.org/debian trixie/main amd64 libglib2.0-data all 2.84.4-3~deb13u5 [1287 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7435420Z #7 2.264 Get:42 http://deb.debian.org/debian trixie/main amd64 x11-common all 1:7.7+24+deb13u1 [217 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7435956Z #7 2.265 Get:43 http://deb.debian.org/debian trixie/main amd64 libice6 amd64 2:1.1.1-1 [65.4 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7436410Z #7 2.265 Get:44 http://deb.debian.org/debian trixie/main amd64 libsm6 amd64 2:1.2.6-1 [37.3 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7436983Z #7 2.265 Get:45 http://deb.debian.org/debian trixie/main amd64 libwayland-client0 amd64 1.23.1-3 [26.8 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7437523Z #7 2.266 Get:46 http://deb.debian.org/debian trixie/main amd64 libxrender1 amd64 1:0.9.12-1 [27.9 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7438050Z #7 2.266 Get:47 http://deb.debian.org/debian trixie/main amd64 mesa-vulkan-drivers amd64 25.0.7-2+deb13u1 [14.2 MB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7438653Z #7 2.300 Get:48 http://deb.debian.org/debian trixie/main amd64 shared-mime-info amd64 2.4-5+b2 [760 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7439178Z #7 2.302 Get:49 http://deb.debian.org/debian trixie/main amd64 xdg-user-dirs amd64 0.18-2 [53.2 kB]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7439678Z #7 2.378 debconf: unable to initialize frontend: Dialog
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7440149Z #7 2.378 debconf: (TERM is not set, so the dialog frontend is not usable.)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.7440703Z #7 2.378 debconf: falling back to frontend: Readline
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.8962194Z #7 2.379 debconf: unable to initialize frontend: Readline
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.8966919Z #7 2.379 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 49.)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.8968346Z #7 2.379 debconf: falling back to frontend: Teletype
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.8968680Z #7 2.382 debconf: unable to initialize frontend: Teletype
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.8969090Z #7 2.382 debconf: (This frontend requires a controlling tty.)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:08.8969437Z #7 2.382 debconf: falling back to frontend: Noninteractive
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.4992125Z #7 3.135 Fetched 66.7 MB in 0s (214 MB/s)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6066327Z #7 3.143 Selecting previously unselected package libexpat1:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6066849Z #7 3.143 (Reading database ... 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6067291Z (Reading database ... 5%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6067619Z (Reading database ... 10%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6067914Z (Reading database ... 15%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6068265Z (Reading database ... 20%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6068553Z (Reading database ... 25%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6068852Z (Reading database ... 30%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6069178Z (Reading database ... 35%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6069469Z (Reading database ... 40%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6069801Z (Reading database ... 45%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6070122Z (Reading database ... 50%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6070429Z (Reading database ... 55%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6070768Z (Reading database ... 60%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6071262Z (Reading database ... 65%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6071623Z (Reading database ... 70%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6071950Z (Reading database ... 75%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6072396Z (Reading database ... 80%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6072980Z (Reading database ... 85%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6073230Z (Reading database ... 90%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6073487Z (Reading database ... 95%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6073724Z (Reading database ... 100%
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6074092Z (Reading database ... 5657 files and directories currently installed.)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6074633Z #7 3.146 Preparing to unpack .../00-libexpat1_2.9.0-1~deb13u1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6075022Z #7 3.146 Unpacking libexpat1:amd64 (2.9.0-1~deb13u1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6075416Z #7 3.158 Selecting previously unselected package libatomic1:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6075941Z #7 3.159 Preparing to unpack .../01-libatomic1_14.2.0-19_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6076470Z #7 3.159 Unpacking libatomic1:amd64 (14.2.0-19) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6076949Z #7 3.167 Selecting previously unselected package libdrm-common.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6077455Z #7 3.167 Preparing to unpack .../02-libdrm-common_2.4.124-2_all.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6077897Z #7 3.168 Unpacking libdrm-common (2.4.124-2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6078290Z #7 3.175 Selecting previously unselected package libdrm2:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6078712Z #7 3.176 Preparing to unpack .../03-libdrm2_2.4.124-2_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6079052Z #7 3.176 Unpacking libdrm2:amd64 (2.4.124-2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6079393Z #7 3.185 Selecting previously unselected package libdrm-amdgpu1:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6079799Z #7 3.185 Preparing to unpack .../04-libdrm-amdgpu1_2.4.124-2_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6080182Z #7 3.186 Unpacking libdrm-amdgpu1:amd64 (2.4.124-2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6080559Z #7 3.194 Selecting previously unselected package libpciaccess0:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6080953Z #7 3.195 Preparing to unpack .../05-libpciaccess0_0.17-3+b3_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6081307Z #7 3.195 Unpacking libpciaccess0:amd64 (0.17-3+b3) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6081674Z #7 3.204 Selecting previously unselected package libdrm-intel1:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6082085Z #7 3.204 Preparing to unpack .../06-libdrm-intel1_2.4.124-2_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6082444Z #7 3.205 Unpacking libdrm-intel1:amd64 (2.4.124-2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6082939Z #7 3.215 Selecting previously unselected package libedit2:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6083302Z #7 3.215 Preparing to unpack .../07-libedit2_3.1-20250104-1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6083894Z #7 3.216 Unpacking libedit2:amd64 (3.1-20250104-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6084264Z #7 3.226 Selecting previously unselected package libelf1t64:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6084628Z #7 3.227 Preparing to unpack .../08-libelf1t64_0.192-4_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6084990Z #7 3.227 Unpacking libelf1t64:amd64 (0.192-4) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.6085432Z #7 3.242 Selecting previously unselected package libwayland-server0:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.8011096Z #7 3.243 Preparing to unpack .../09-libwayland-server0_1.23.1-3_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.8011743Z #7 3.244 Unpacking libwayland-server0:amd64 (1.23.1-3) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.8012447Z #7 3.253 Selecting previously unselected package libxml2:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.8013221Z #7 3.253 Preparing to unpack .../10-libxml2_2.12.7+dfsg+really2.9.14-2.1+deb13u3_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.8013946Z #7 3.254 Unpacking libxml2:amd64 (2.12.7+dfsg+really2.9.14-2.1+deb13u3) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.8014538Z #7 3.286 Selecting previously unselected package libz3-4:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.8015093Z #7 3.286 Preparing to unpack .../11-libz3-4_4.13.3-1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.8015618Z #7 3.287 Unpacking libz3-4:amd64 (4.13.3-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:09.9258829Z #7 3.562 Selecting previously unselected package libllvm19:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.0783590Z #7 3.562 Preparing to unpack .../12-libllvm19_1%3a19.1.7-3+b1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.0784795Z #7 3.563 Unpacking libllvm19:amd64 (1:19.1.7-3+b1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.4519782Z #7 4.088 Selecting previously unselected package libsensors-config.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5523575Z #7 4.089 Preparing to unpack .../13-libsensors-config_1%3a3.6.2-2_all.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5524229Z #7 4.089 Unpacking libsensors-config (1:3.6.2-2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5524692Z #7 4.098 Selecting previously unselected package libsensors5:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5525126Z #7 4.099 Preparing to unpack .../14-libsensors5_1%3a3.6.2-2_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5525481Z #7 4.099 Unpacking libsensors5:amd64 (1:3.6.2-2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5525854Z #7 4.108 Selecting previously unselected package libxau6:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5526285Z #7 4.108 Preparing to unpack .../15-libxau6_1%3a1.0.11-1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5526701Z #7 4.109 Unpacking libxau6:amd64 (1:1.0.11-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5527140Z #7 4.117 Selecting previously unselected package libxdmcp6:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5527654Z #7 4.118 Preparing to unpack .../16-libxdmcp6_1%3a1.1.5-1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5528113Z #7 4.118 Unpacking libxdmcp6:amd64 (1:1.1.5-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5528472Z #7 4.126 Selecting previously unselected package libxcb1:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5528882Z #7 4.127 Preparing to unpack .../17-libxcb1_1.17.0-2+b1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5529219Z #7 4.128 Unpacking libxcb1:amd64 (1.17.0-2+b1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5529544Z #7 4.137 Selecting previously unselected package libx11-data.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5529934Z #7 4.138 Preparing to unpack .../18-libx11-data_2%3a1.8.12-1_all.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5530294Z #7 4.138 Unpacking libx11-data (2:1.8.12-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5530615Z #7 4.157 Selecting previously unselected package libx11-6:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5530993Z #7 4.158 Preparing to unpack .../19-libx11-6_2%3a1.8.12-1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5531352Z #7 4.158 Unpacking libx11-6:amd64 (2:1.8.12-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5531691Z #7 4.188 Selecting previously unselected package libx11-xcb1:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.5532088Z #7 4.188 Preparing to unpack .../20-libx11-xcb1_2%3a1.8.12-1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7815691Z #7 4.189 Unpacking libx11-xcb1:amd64 (2:1.8.12-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7816576Z #7 4.200 Selecting previously unselected package libxcb-dri3-0:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7817111Z #7 4.200 Preparing to unpack .../21-libxcb-dri3-0_1.17.0-2+b1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7817678Z #7 4.201 Unpacking libxcb-dri3-0:amd64 (1.17.0-2+b1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7818159Z #7 4.211 Selecting previously unselected package libxcb-present0:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7818718Z #7 4.212 Preparing to unpack .../22-libxcb-present0_1.17.0-2+b1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7819225Z #7 4.212 Unpacking libxcb-present0:amd64 (1.17.0-2+b1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7819662Z #7 4.222 Selecting previously unselected package libxcb-randr0:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7820127Z #7 4.223 Preparing to unpack .../23-libxcb-randr0_1.17.0-2+b1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7820581Z #7 4.223 Unpacking libxcb-randr0:amd64 (1.17.0-2+b1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7821011Z #7 4.234 Selecting previously unselected package libxcb-sync1:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7821481Z #7 4.235 Preparing to unpack .../24-libxcb-sync1_1.17.0-2+b1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7821924Z #7 4.235 Unpacking libxcb-sync1:amd64 (1.17.0-2+b1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7822346Z #7 4.245 Selecting previously unselected package libxcb-xfixes0:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7823029Z #7 4.246 Preparing to unpack .../25-libxcb-xfixes0_1.17.0-2+b1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7823516Z #7 4.246 Unpacking libxcb-xfixes0:amd64 (1.17.0-2+b1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7823990Z #7 4.257 Selecting previously unselected package libxshmfence1:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7824497Z #7 4.258 Preparing to unpack .../26-libxshmfence1_1.3.3-1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7824918Z #7 4.258 Unpacking libxshmfence1:amd64 (1.3.3-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7825363Z #7 4.266 Selecting previously unselected package mesa-libgallium:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7826045Z #7 4.266 Preparing to unpack .../27-mesa-libgallium_25.0.7-2+deb13u1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.7826506Z #7 4.267 Unpacking mesa-libgallium:amd64 (25.0.7-2+deb13u1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:10.9485212Z #7 4.584 Selecting previously unselected package libgbm1:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0553383Z #7 4.585 Preparing to unpack .../28-libgbm1_25.0.7-2+deb13u1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0554070Z #7 4.586 Unpacking libgbm1:amd64 (25.0.7-2+deb13u1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0554457Z #7 4.595 Selecting previously unselected package libglvnd0:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0554858Z #7 4.596 Preparing to unpack .../29-libglvnd0_1.7.0-1+b2_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0555187Z #7 4.596 Unpacking libglvnd0:amd64 (1.7.0-1+b2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0555522Z #7 4.607 Selecting previously unselected package libxcb-glx0:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0555931Z #7 4.608 Preparing to unpack .../30-libxcb-glx0_1.17.0-2+b1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0556264Z #7 4.608 Unpacking libxcb-glx0:amd64 (1.17.0-2+b1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0556645Z #7 4.619 Selecting previously unselected package libxcb-shm0:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0557003Z #7 4.620 Preparing to unpack .../31-libxcb-shm0_1.17.0-2+b1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0557458Z #7 4.620 Unpacking libxcb-shm0:amd64 (1.17.0-2+b1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0557874Z #7 4.631 Selecting previously unselected package libxext6:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0558307Z #7 4.631 Preparing to unpack .../32-libxext6_2%3a1.3.4-1+b3_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0558787Z #7 4.632 Unpacking libxext6:amd64 (2:1.3.4-1+b3) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0559231Z #7 4.640 Selecting previously unselected package libxxf86vm1:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0559792Z #7 4.641 Preparing to unpack .../33-libxxf86vm1_1%3a1.1.4-1+b4_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0560244Z #7 4.642 Unpacking libxxf86vm1:amd64 (1:1.1.4-1+b4) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0560579Z #7 4.650 Selecting previously unselected package libvulkan1:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0561087Z #7 4.650 Preparing to unpack .../34-libvulkan1_1.4.309.0-1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0561548Z #7 4.651 Unpacking libvulkan1:amd64 (1.4.309.0-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0562034Z #7 4.664 Selecting previously unselected package libgl1-mesa-dri:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0562513Z #7 4.664 Preparing to unpack .../35-libgl1-mesa-dri_25.0.7-2+deb13u1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0563168Z #7 4.667 Unpacking libgl1-mesa-dri:amd64 (25.0.7-2+deb13u1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0563682Z #7 4.677 Selecting previously unselected package libglx-mesa0:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0564085Z #7 4.678 Preparing to unpack .../36-libglx-mesa0_25.0.7-2+deb13u1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0564479Z #7 4.678 Unpacking libglx-mesa0:amd64 (25.0.7-2+deb13u1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.0564832Z #7 4.691 Selecting previously unselected package libglx0:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.2019867Z #7 4.692 Preparing to unpack .../37-libglx0_1.7.0-1+b2_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.2020503Z #7 4.692 Unpacking libglx0:amd64 (1.7.0-1+b2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.2020979Z #7 4.702 Selecting previously unselected package libgl1:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.2021334Z #7 4.702 Preparing to unpack .../38-libgl1_1.7.0-1+b2_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.2021686Z #7 4.703 Unpacking libgl1:amd64 (1.7.0-1+b2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.2022054Z #7 4.715 Selecting previously unselected package libglib2.0-0t64:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.2022467Z #7 4.716 Preparing to unpack .../39-libglib2.0-0t64_2.84.4-3~deb13u5_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.2023018Z #7 4.720 Unpacking libglib2.0-0t64:amd64 (2.84.4-3~deb13u5) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.2023373Z #7 4.777 Selecting previously unselected package libglib2.0-data.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.2023797Z #7 4.778 Preparing to unpack .../40-libglib2.0-data_2.84.4-3~deb13u5_all.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.2024167Z #7 4.779 Unpacking libglib2.0-data (2.84.4-3~deb13u5) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.2024545Z #7 4.838 Selecting previously unselected package x11-common.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.4043292Z #7 4.839 Preparing to unpack .../41-x11-common_1%3a7.7+24+deb13u1_all.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.4044317Z #7 4.840 Unpacking x11-common (1:7.7+24+deb13u1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.4046613Z #7 4.850 Selecting previously unselected package libice6:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.4047388Z #7 4.851 Preparing to unpack .../42-libice6_2%3a1.1.1-1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.4047997Z #7 4.851 Unpacking libice6:amd64 (2:1.1.1-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.4048663Z #7 4.860 Selecting previously unselected package libsm6:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.4049456Z #7 4.861 Preparing to unpack .../43-libsm6_2%3a1.2.6-1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.4051205Z #7 4.861 Unpacking libsm6:amd64 (2:1.2.6-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.4051825Z #7 4.870 Selecting previously unselected package libwayland-client0:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.4052545Z #7 4.871 Preparing to unpack .../44-libwayland-client0_1.23.1-3_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.4053488Z #7 4.871 Unpacking libwayland-client0:amd64 (1.23.1-3) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.4054160Z #7 4.880 Selecting previously unselected package libxrender1:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.4054895Z #7 4.880 Preparing to unpack .../45-libxrender1_1%3a0.9.12-1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.4055510Z #7 4.881 Unpacking libxrender1:amd64 (1:0.9.12-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.4056208Z #7 4.889 Selecting previously unselected package mesa-vulkan-drivers:amd64.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.4056952Z #7 4.889 Preparing to unpack .../46-mesa-vulkan-drivers_25.0.7-2+deb13u1_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.4057795Z #7 4.890 Unpacking mesa-vulkan-drivers:amd64 (25.0.7-2+deb13u1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.5620697Z #7 5.198 Selecting previously unselected package shared-mime-info.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6785327Z #7 5.199 Preparing to unpack .../47-shared-mime-info_2.4-5+b2_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6785902Z #7 5.199 Unpacking shared-mime-info (2.4-5+b2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6786511Z #7 5.238 Selecting previously unselected package xdg-user-dirs.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6786951Z #7 5.239 Preparing to unpack .../48-xdg-user-dirs_0.18-2_amd64.deb ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6787285Z #7 5.241 Unpacking xdg-user-dirs (0.18-2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6787660Z #7 5.255 Setting up libexpat1:amd64 (2.9.0-1~deb13u1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6787995Z #7 5.256 Setting up libwayland-server0:amd64 (1.23.1-3) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6788337Z #7 5.258 Setting up libpciaccess0:amd64 (0.17-3+b3) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6788699Z #7 5.259 Setting up libxau6:amd64 (1:1.0.11-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6788978Z #7 5.260 Setting up libxdmcp6:amd64 (1:1.1.5-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6789291Z #7 5.261 Setting up libxcb1:amd64 (1.17.0-2+b1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6789592Z #7 5.262 Setting up libxcb-xfixes0:amd64 (1.17.0-2+b1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6789898Z #7 5.263 Setting up xdg-user-dirs (0.18-2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6790241Z #7 5.268 Setting up libglvnd0:amd64 (1.7.0-1+b2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6790528Z #7 5.269 Setting up libxcb-glx0:amd64 (1.17.0-2+b1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6790845Z #7 5.270 Setting up libedit2:amd64 (3.1-20250104-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6791140Z #7 5.271 Setting up x11-common (1:7.7+24+deb13u1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6791450Z #7 5.314 debconf: unable to initialize frontend: Dialog
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6791840Z #7 5.314 debconf: (TERM is not set, so the dialog frontend is not usable.)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.6792178Z #7 5.314 debconf: falling back to frontend: Readline
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8769629Z #7 5.315 debconf: unable to initialize frontend: Readline
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8771061Z #7 5.315 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/x86_64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/x86_64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/x86_64-linux-gnu/perl-base /usr/lib/x86_64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8.)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8772195Z #7 5.315 debconf: falling back to frontend: Teletype
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8772531Z #7 5.317 debconf: unable to initialize frontend: Teletype
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8780602Z #7 5.317 debconf: (This frontend requires a controlling tty.)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8780956Z #7 5.317 debconf: falling back to frontend: Noninteractive
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8781419Z #7 5.325 invoke-rc.d: could not determine current runlevel
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8781749Z #7 5.327 invoke-rc.d: policy-rc.d denied execution of start.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8782458Z #7 5.329 Setting up libsensors-config (1:3.6.2-2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8783052Z #7 5.331 Setting up libxcb-shm0:amd64 (1.17.0-2+b1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8783347Z #7 5.332 Setting up libelf1t64:amd64 (0.192-4) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8783708Z #7 5.333 Setting up libxcb-present0:amd64 (1.17.0-2+b1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8784016Z #7 5.335 Setting up libz3-4:amd64 (4.13.3-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8784338Z #7 5.336 Setting up libglib2.0-data (2.84.4-3~deb13u5) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8784758Z #7 5.337 Setting up libx11-data (2:1.8.12-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8785092Z #7 5.338 Setting up libxcb-sync1:amd64 (1.17.0-2+b1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8785486Z #7 5.339 Setting up libatomic1:amd64 (14.2.0-19) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8785794Z #7 5.341 Setting up libsensors5:amd64 (1:3.6.2-2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8786111Z #7 5.342 Setting up libvulkan1:amd64 (1.4.309.0-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8786470Z #7 5.343 Setting up libxshmfence1:amd64 (1.3.3-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8786836Z #7 5.344 Setting up libxcb-randr0:amd64 (1.17.0-2+b1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8787211Z #7 5.345 Setting up libx11-6:amd64 (2:1.8.12-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8787559Z #7 5.346 Setting up libdrm-common (2.4.124-2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8787918Z #7 5.347 Setting up libxml2:amd64 (2.12.7+dfsg+really2.9.14-2.1+deb13u3) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8788342Z #7 5.348 Setting up libwayland-client0:amd64 (1.23.1-3) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8788661Z #7 5.349 Setting up libxcb-dri3-0:amd64 (1.17.0-2+b1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8789085Z #7 5.351 Setting up libllvm19:amd64 (1:19.1.7-3+b1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8789467Z #7 5.352 Setting up libx11-xcb1:amd64 (2:1.8.12-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8789808Z #7 5.353 Setting up libice6:amd64 (2:1.1.1-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8790147Z #7 5.354 Setting up libxrender1:amd64 (1:0.9.12-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8790445Z #7 5.355 Setting up libxext6:amd64 (2:1.3.4-1+b3) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8790823Z #7 5.357 Setting up libxxf86vm1:amd64 (1:1.1.4-1+b4) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8791227Z #7 5.358 Setting up libglib2.0-0t64:amd64 (2.84.4-3~deb13u5) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8791631Z #7 5.360 No schema files found: doing nothing.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:11.8791971Z #7 5.362 Setting up shared-mime-info (2.4-5+b2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:12.0745845Z #7 5.710 Setting up libdrm2:amd64 (2.4.124-2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:12.2395824Z #7 5.712 Setting up libsm6:amd64 (2:1.2.6-1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:12.2396265Z #7 5.713 Setting up libdrm-amdgpu1:amd64 (2.4.124-2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:12.2396645Z #7 5.714 Setting up mesa-vulkan-drivers:amd64 (25.0.7-2+deb13u1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:12.2397030Z #7 5.715 Setting up libdrm-intel1:amd64 (2.4.124-2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:12.2397372Z #7 5.716 Setting up mesa-libgallium:amd64 (25.0.7-2+deb13u1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:12.2397758Z #7 5.716 Setting up libgbm1:amd64 (25.0.7-2+deb13u1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:12.2398098Z #7 5.718 Setting up libgl1-mesa-dri:amd64 (25.0.7-2+deb13u1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:12.2398448Z #7 5.722 Setting up libglx-mesa0:amd64 (25.0.7-2+deb13u1) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:12.2398802Z #7 5.723 Setting up libglx0:amd64 (1.7.0-1+b2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:12.2399089Z #7 5.724 Setting up libgl1:amd64 (1.7.0-1+b2) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:12.2399490Z #7 5.725 Processing triggers for libc-bin (2.41-12+deb13u5) ...
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:13.0524146Z #7 DONE 6.7s
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:13.2216178Z 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:13.2216539Z #8 [3/7] WORKDIR /app
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:13.2217144Z #8 DONE 0.0s
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:13.2217304Z 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:13.2217486Z #9 [4/7] COPY requirements.txt .
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:13.2217833Z #9 DONE 0.0s
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:13.2218070Z 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:13.2218280Z #10 [5/7] RUN pip install --no-cache-dir -r requirements.txt
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:14.3098843Z #10 1.239 Collecting opencv-python==5.0.0.93 (from -r requirements.txt (line 2))
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:14.4653232Z #10 1.274   Downloading opencv_python-5.0.0.93-cp37-abi3-manylinux_2_28_x86_64.whl.metadata (19 kB)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:14.4654178Z #10 1.394 Collecting boto3==1.43.46 (from -r requirements.txt (line 3))
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:14.5871412Z #10 1.402   Downloading boto3-1.43.46-py3-none-any.whl.metadata (6.6 kB)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:14.5872283Z #10 1.516 Collecting numpy>=2 (from opencv-python==5.0.0.93->-r requirements.txt (line 2))
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:14.7193949Z #10 1.524   Downloading numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:14.7195094Z #10 1.648 Collecting botocore<1.44.0,>=1.43.46 (from boto3==1.43.46->-r requirements.txt (line 3))
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:14.8259206Z #10 1.657   Downloading botocore-1.43.127-py3-none-any.whl.metadata (5.6 kB)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:14.8259934Z #10 1.669 Collecting jmespath<2.0.0,>=0.7.1 (from boto3==1.43.46->-r requirements.txt (line 3))
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:14.8260835Z #10 1.676   Downloading jmespath-1.1.0-py3-none-any.whl.metadata (7.6 kB)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:14.8261571Z #10 1.690 Collecting s3transfer<0.20.0,>=0.19.0 (from boto3==1.43.46->-r requirements.txt (line 3))
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:14.8262334Z #10 1.698   Downloading s3transfer-0.19.3-py3-none-any.whl.metadata (1.7 kB)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:14.8263344Z #10 1.710 Collecting python-dateutil<3.0.0,>=2.1 (from botocore<1.44.0,>=1.43.46->boto3==1.43.46->-r requirements.txt (line 3))
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:14.8263924Z #10 1.718   Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:14.8264575Z #10 1.734 Collecting urllib3!=2.2.0,<3,>=1.25.4 (from botocore<1.44.0,>=1.43.46->boto3==1.43.46->-r requirements.txt (line 3))
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:14.8265062Z #10 1.743   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:14.8265598Z #10 1.755 Collecting six>=1.5 (from python-dateutil<3.0.0,>=2.1->botocore<1.44.0,>=1.43.46->boto3==1.43.46->-r requirements.txt (line 3))
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:15.0040294Z #10 1.763   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:15.0041247Z #10 1.782 Downloading opencv_python-5.0.0.93-cp37-abi3-manylinux_2_28_x86_64.whl (73.8 MB)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:15.1552386Z #10 1.969    ÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöü 73.8/73.8 MB 435.8 MB/s  0:00:00
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:15.1553547Z #10 1.977 Downloading boto3-1.43.46-py3-none-any.whl (140 kB)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:15.1554504Z #10 1.986 Downloading botocore-1.43.127-py3-none-any.whl (16.3 MB)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:15.1555321Z #10 2.015    ÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöü 16.3/16.3 MB 576.8 MB/s  0:00:00
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:15.1555884Z #10 2.023 Downloading jmespath-1.1.0-py3-none-any.whl (20 kB)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:15.1556469Z #10 2.031 Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:15.1557056Z #10 2.040 Downloading s3transfer-0.19.3-py3-none-any.whl (90 kB)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:15.1557734Z #10 2.048 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:15.1558479Z #10 2.057 Downloading numpy-2.5.5-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:15.3135820Z #10 2.084    ÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöüÔöü 15.7/15.7 MB 598.0 MB/s  0:00:00
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:15.3136552Z #10 2.092 Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:15.3283028Z #10 2.257 Installing collected packages: urllib3, six, numpy, jmespath, python-dateutil, opencv-python, botocore, s3transfer, boto3
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:18.0095874Z #10 4.938 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:18.1618786Z #10 4.939 Successfully installed boto3-1.43.46 botocore-1.43.127 jmespath-1.1.0 numpy-2.5.5 opencv-python-5.0.0.93 python-dateutil-2.9.0.post0 s3transfer-0.19.3 six-1.17.0 urllib3-2.8.0
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:18.1620611Z #10 4.940 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:18.1621749Z #10 4.940 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:18.1622036Z #10 4.940 [notice] A new release of pip is available: 26.2.2 -> 26.3
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:18.1622458Z #10 4.940 [notice] To update, run: pip install --upgrade pip
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:18.2470978Z #10 DONE 5.2s
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:18.3650830Z 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:18.3651401Z #11 [6/7] COPY python/ .
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:18.3651748Z #11 DONE 0.0s
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:18.3651864Z 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:18.3652415Z #12 [7/7] RUN useradd --create-home --uid 1000 argus
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:18.5178856Z #12 DONE 0.1s
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:18.5179245Z 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:18.5179504Z #13 exporting to image
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:18.5179976Z #13 exporting layers
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:26.6719318Z #13 exporting layers 8.3s done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:26.8349561Z #13 exporting manifest sha256:bb44f88a1761fa90e2386f83858521fbb266890bf5a5f270ff97b06b2f10a924 done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:26.8350502Z #13 exporting config sha256:996caa1325ed8293308cabe7a40072069c030f2850d2f3fb5bee86ed68b29ca4 done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:26.8351332Z #13 exporting attestation manifest sha256:86e7f49cbd11449959c7cca53588dc364120bcd421ce5c0f385f095058cdd955 done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:26.8352322Z #13 exporting manifest list sha256:20ab4643e761014dcd5d4878565f10527d2963ad8f2737a57455969130caf8f0 done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:26.8353226Z #13 naming to docker.io/library/argus:v2-ci done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:26.8353557Z #13 unpacking to docker.io/library/argus:v2-ci
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:28.9166538Z #13 unpacking to docker.io/library/argus:v2-ci 2.2s done
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:28.9580706Z #13 DONE 10.6s
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:28.9649212Z ##[group]Run docker run --rm \
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:28.9649543Z ^[[36;1mdocker run --rm \^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:28.9650173Z ^[[36;1m  --entrypoint python \^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:28.9650446Z ^[[36;1m  argus:v2-ci \^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:28.9651019Z ^[[36;1m  -c "import pathlib; files = list(pathlib.Path('/app').rglob('*.py')); [compile(f.read_text(), str(f), 'exec') for f in files]; print(f'Successfully validated {len(files)} Python files')"^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:28.9681157Z shell: /usr/bin/bash -e {0}
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:28.9681605Z env:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:28.9681876Z   AWS_REGION: eu-south-2
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:28.9682155Z   AWS_ACCOUNT_ID: 277140629979
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:28.9682412Z   ECR_REPOSITORY: argus
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:28.9682638Z ##[endgroup]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:30.9580652Z Successfully validated 9 Python files
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:31.0239656Z ##[group]Run aws-actions/configure-aws-credentials@v4
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:31.0240010Z with:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:31.0240601Z   role-to-assume: ***
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:31.0240861Z   aws-region: eu-south-2
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:31.0241121Z   audience: sts.amazonaws.com
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:31.0241448Z   output-env-credentials: true
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:31.0241725Z env:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:31.0241956Z   AWS_REGION: eu-south-2
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:31.0242204Z   AWS_ACCOUNT_ID: 277140629979
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:31.0242454Z   ECR_REPOSITORY: argus
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:31.0242926Z ##[endgroup]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:31.5289184Z Assuming role with OIDC
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:32.0089470Z Authenticated as assumedRoleId AROAUBBW6NHNRVZBGUFB6:GitHubActions
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:32.2646795Z ##[group]Run aws ecr get-login-password --region "$AWS_REGION" | \
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:32.2647213Z ^[[36;1maws ecr get-login-password --region "$AWS_REGION" | \^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:32.2647653Z ^[[36;1m  docker login --username AWS --password-stdin \^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:32.2648006Z ^[[36;1m  "$AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com"^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:32.2676805Z shell: /usr/bin/bash -e {0}
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:32.2677198Z env:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:32.2677462Z   AWS_REGION: eu-south-2
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:32.2677768Z   AWS_ACCOUNT_ID: 277140629979
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:32.2678065Z   ECR_REPOSITORY: argus
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:32.2678325Z   AWS_DEFAULT_REGION: eu-south-2
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:32.2678803Z   AWS_ACCESS_KEY_ID: ***
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:32.2679121Z   AWS_SECRET_ACCESS_KEY: ***
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:32.2682173Z   AWS_SESSION_TOKEN: ***
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:32.2682458Z ##[endgroup]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0697128Z 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0699320Z WARNING! Your credentials are stored unencrypted in '/home/runner/.docker/config.json'.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0699862Z Login Succeeded
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0700480Z Configure a credential helper to remove this warning. See
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0700983Z https://docs.docker.com/go/credential-store/
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0701212Z 
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0748232Z ##[group]Run ECR_REGISTRY="$AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com"
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0748980Z ^[[36;1mECR_REGISTRY="$AWS_ACCOUNT_ID.dkr.ecr.$AWS_REGION.amazonaws.com"^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0749443Z ^[[36;1m^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0749905Z ^[[36;1mdocker tag argus:v2-ci "$ECR_REGISTRY/$ECR_REPOSITORY:latest"^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0750457Z ^[[36;1mdocker tag argus:v2-ci "$ECR_REGISTRY/$ECR_REPOSITORY:$GITHUB_SHA"^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0750961Z ^[[36;1m^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0751338Z ^[[36;1mdocker push "$ECR_REGISTRY/$ECR_REPOSITORY:latest"^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0751902Z ^[[36;1mdocker push "$ECR_REGISTRY/$ECR_REPOSITORY:$GITHUB_SHA"^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0794639Z shell: /usr/bin/bash -e {0}
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0795008Z env:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0795313Z   AWS_REGION: eu-south-2
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0795782Z   AWS_ACCOUNT_ID: 277140629979
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0796167Z   ECR_REPOSITORY: argus
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0796586Z   AWS_DEFAULT_REGION: eu-south-2
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0797211Z   AWS_ACCESS_KEY_ID: ***
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0797792Z   AWS_SECRET_ACCESS_KEY: ***
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0802974Z   AWS_SESSION_TOKEN: ***
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.0803447Z ##[endgroup]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.1401764Z The push refers to repository [277140629979.dkr.ecr.eu-south-2.amazonaws.com/argus]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.2418340Z 84eef83222bb: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.2418741Z d8ff2d157126: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.2419248Z 8340e5a2241f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.2419546Z 2d40585714b5: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.2419922Z 04f5b393feb1: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.2420197Z 4289ee8df414: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.2420529Z 40748add9f4f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.2420844Z 80b9c2d0e69f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.2421166Z d17b166ebf3f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.2421483Z e5b2be283cd9: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.2421770Z c886fdec419d: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.3415759Z 04f5b393feb1: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.3416414Z 4289ee8df414: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.3417032Z 40748add9f4f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.3417523Z 80b9c2d0e69f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.3417967Z d17b166ebf3f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.3418347Z e5b2be283cd9: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.3418895Z c886fdec419d: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.3419207Z 84eef83222bb: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.3419600Z d8ff2d157126: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.3420057Z 8340e5a2241f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.3420779Z 2d40585714b5: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.4417537Z 84eef83222bb: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.4418079Z d8ff2d157126: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.4418724Z 8340e5a2241f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.4419138Z 2d40585714b5: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.4419624Z 04f5b393feb1: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.4420225Z 4289ee8df414: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.4420674Z 40748add9f4f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.4421134Z 80b9c2d0e69f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.4421534Z d17b166ebf3f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.4421942Z e5b2be283cd9: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.4422274Z c886fdec419d: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.5411660Z 80b9c2d0e69f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.5412998Z d17b166ebf3f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.5413413Z e5b2be283cd9: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.5413727Z c886fdec419d: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.5414177Z 84eef83222bb: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.5414484Z d8ff2d157126: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.5414953Z 8340e5a2241f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.5415245Z 2d40585714b5: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.5415594Z 04f5b393feb1: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.5415921Z 4289ee8df414: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.5416251Z 40748add9f4f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.6415377Z c886fdec419d: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.6415742Z 84eef83222bb: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.6416284Z d8ff2d157126: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.6416830Z 8340e5a2241f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.6417141Z 2d40585714b5: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.6417457Z 04f5b393feb1: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.6417721Z 4289ee8df414: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.6418038Z 40748add9f4f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.6418330Z 80b9c2d0e69f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.6418674Z d17b166ebf3f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.6419117Z e5b2be283cd9: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.7416962Z 84eef83222bb: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.7417361Z d8ff2d157126: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.7417659Z 8340e5a2241f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.7417999Z 2d40585714b5: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.7418255Z 04f5b393feb1: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.7418558Z 4289ee8df414: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.7418864Z 40748add9f4f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.7419197Z 80b9c2d0e69f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.7419552Z d17b166ebf3f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.7419854Z e5b2be283cd9: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.7420246Z c886fdec419d: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.8419180Z 2d40585714b5: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.8419710Z 04f5b393feb1: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.8420050Z 4289ee8df414: Layer already exists
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.8420458Z 40748add9f4f: Layer already exists
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.8420775Z 80b9c2d0e69f: Layer already exists
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.8421065Z d17b166ebf3f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.8421334Z e5b2be283cd9: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.8421594Z c886fdec419d: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.8422001Z 84eef83222bb: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.8422293Z d8ff2d157126: Layer already exists
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.8422913Z 8340e5a2241f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.9414440Z d17b166ebf3f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.9415059Z e5b2be283cd9: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.9415343Z c886fdec419d: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.9415627Z 84eef83222bb: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.9415961Z 8340e5a2241f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.9416274Z 2d40585714b5: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:37.9416622Z 04f5b393feb1: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:38.3417085Z c886fdec419d: Pushed
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:38.4415046Z d17b166ebf3f: Pushed
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:38.4416058Z e5b2be283cd9: Pushed
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:38.4416576Z 84eef83222bb: Pushed
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:38.4416903Z 2d40585714b5: Pushed
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:44.5417418Z 8340e5a2241f: Pushed
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:45.3418939Z 04f5b393feb1: Pushed
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.2685414Z latest: digest: sha256:20ab4643e761014dcd5d4878565f10527d2963ad8f2737a57455969130caf8f0 size: 856
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.2794509Z The push refers to repository [277140629979.dkr.ecr.eu-south-2.amazonaws.com/argus]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.3802224Z c886fdec419d: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.3803007Z 40748add9f4f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.3803328Z d8ff2d157126: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.3803764Z 4289ee8df414: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.3804042Z e5b2be283cd9: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.3804336Z 80b9c2d0e69f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.3804893Z 84eef83222bb: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.3805178Z 2d40585714b5: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.3805536Z 04f5b393feb1: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.3805828Z 8340e5a2241f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.3806210Z d17b166ebf3f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.4810504Z 4289ee8df414: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.4810957Z e5b2be283cd9: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.4811428Z 80b9c2d0e69f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.4811924Z 84eef83222bb: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.4812219Z 2d40585714b5: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.4812623Z 04f5b393feb1: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.4813108Z 8340e5a2241f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.4813464Z d17b166ebf3f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.4813755Z c886fdec419d: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.4814084Z 40748add9f4f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.4814415Z d8ff2d157126: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.5800487Z c886fdec419d: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.5801146Z 40748add9f4f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.5801657Z d8ff2d157126: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.5802377Z 4289ee8df414: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.5803119Z e5b2be283cd9: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.5803919Z 80b9c2d0e69f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.5805294Z 84eef83222bb: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.5805977Z 2d40585714b5: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.5806459Z 04f5b393feb1: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.5807140Z 8340e5a2241f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.5807665Z d17b166ebf3f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.6809831Z 2d40585714b5: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.6810715Z 04f5b393feb1: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.6811374Z 8340e5a2241f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.6812073Z d17b166ebf3f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.6813128Z c886fdec419d: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.6813522Z 40748add9f4f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.6814022Z d8ff2d157126: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.6814322Z 4289ee8df414: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.6814682Z e5b2be283cd9: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.6815027Z 80b9c2d0e69f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.6815349Z 84eef83222bb: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.7810473Z 8340e5a2241f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.7810775Z d17b166ebf3f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.7811074Z c886fdec419d: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.7811401Z 40748add9f4f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.7811695Z d8ff2d157126: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.7812061Z 4289ee8df414: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.7812377Z e5b2be283cd9: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.7812899Z 80b9c2d0e69f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.7813208Z 84eef83222bb: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.7813542Z 2d40585714b5: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.7813891Z 04f5b393feb1: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.8803150Z 80b9c2d0e69f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.8803793Z 84eef83222bb: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.8804187Z 2d40585714b5: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.8804879Z 04f5b393feb1: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.8805272Z 8340e5a2241f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.8805651Z d17b166ebf3f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.8806001Z c886fdec419d: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.8806353Z 40748add9f4f: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.8806721Z d8ff2d157126: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.8807059Z 4289ee8df414: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.8807421Z e5b2be283cd9: Waiting
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.9803144Z c886fdec419d: Already exists
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.9803672Z 40748add9f4f: Layer already exists
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.9804152Z d8ff2d157126: Layer already exists
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.9804567Z 4289ee8df414: Layer already exists
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.9804932Z e5b2be283cd9: Layer already exists
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.9805285Z 80b9c2d0e69f: Layer already exists
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.9805578Z 84eef83222bb: Layer already exists
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.9805885Z 2d40585714b5: Layer already exists
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.9806167Z 04f5b393feb1: Layer already exists
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.9806457Z 8340e5a2241f: Layer already exists
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:46.9806787Z d17b166ebf3f: Layer already exists
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.4478833Z dadae4965f767703921b0e6f2f4f08c8ea94be26: digest: sha256:20ab4643e761014dcd5d4878565f10527d2963ad8f2737a57455969130caf8f0 size: 856
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.4519280Z ##[group]Run echo "Argus v2 validation and ECR publishing completed successfully"
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.4519753Z ^[[36;1mecho "Argus v2 validation and ECR publishing completed successfully"^[[0m
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.4549886Z shell: /usr/bin/bash -e {0}
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.4550181Z env:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.4550465Z   AWS_REGION: eu-south-2
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.4550762Z   AWS_ACCOUNT_ID: 277140629979
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.4551074Z   ECR_REPOSITORY: argus
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.4551352Z   AWS_DEFAULT_REGION: eu-south-2
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.4551838Z   AWS_ACCESS_KEY_ID: ***
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.4552191Z   AWS_SECRET_ACCESS_KEY: ***
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.4555868Z   AWS_SESSION_TOKEN: ***
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.4556173Z ##[endgroup]
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.4601649Z Argus v2 validation and ECR publishing completed successfully
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.4693679Z Post job cleanup.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.5539900Z Post job cleanup.
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.6151954Z [command]/usr/bin/git version
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.6183823Z git version 2.56.1
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.6214739Z Temporarily overriding HOME='/home/runner/work/_temp/ab0ff28a-b5ba-4050-9537-2780dd5ef66c' before making global git config changes
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.6215420Z Adding repository directory to the temporary git global config as a safe directory
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.6220959Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/aws_portfolio/aws_portfolio
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.6249150Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.6274171Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.6468366Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.6485941Z http.https://github.com/.extraheader
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.6499900Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.6525922Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.6732657Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.6762092Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.7027414Z Cleaning up orphan processes
+Build, validate and publish Argus v2	UNKNOWN STEP	2026-12-02T09:43:47.7292355Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, aws-actions/configure-aws-credentials@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	´╗┐2026-12-02T09:43:56.8482914Z Current runner version: '2.338.2'
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8492636Z Runner name: 'argus-windows-local'
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8493100Z Runner group name: 'Default'
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8493652Z Machine name: 'VALEROKUPC'
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8495686Z ##[group]GITHUB_TOKEN Permissions
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8497100Z Contents: read
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8497384Z Metadata: read
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8497655Z ##[endgroup]
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8498959Z Secret source: Actions
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8499410Z Cache mode: write
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8499812Z Prepare workflow directory
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8724008Z Prepare all required actions
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8761446Z Complete job name: Deploy Argus v2 to local Docker Desktop
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7476575Z ##[group]Run $envFile = 'C:\Terraform\WORKSPACE\Proyectos Github\Advanced\2. Project Argus\v2\.env'
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7477550Z ^[[36;1m$envFile = 'C:\Terraform\WORKSPACE\Proyectos Github\Advanced\2. Project Argus\v2\.env'^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7478121Z ^[[36;1m$awsCredentials = "$env:USERPROFILE\.aws"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7478824Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7479230Z ^[[36;1mif (!(Test-Path $envFile)) {^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7479709Z ^[[36;1m  throw "Argus .env file not found: $envFile"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7480082Z ^[[36;1m}^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7480346Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7480635Z ^[[36;1mif (!(Test-Path $awsCredentials)) {^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7481087Z ^[[36;1m  throw "AWS credentials directory not found: $awsCredentials"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7481528Z ^[[36;1m}^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7481785Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7482073Z ^[[36;1mdocker info --format '{{.OSType}}'^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7507804Z shell: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE -command ". '{0}'"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7508470Z env:
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7508765Z   AWS_REGION: eu-south-2
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7509081Z   AWS_ACCOUNT_ID: 277140629979
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7509393Z   ECR_REPOSITORY: argus
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7509699Z ##[endgroup]
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1323402Z linux
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1666625Z ##[group]Run Write-Host "Checking AWS identity..."
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1667151Z ^[[36;1mWrite-Host "Checking AWS identity..."^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1667554Z ^[[36;1maws sts get-caller-identity^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1667846Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1668084Z ^[[36;1mif ($LASTEXITCODE -ne 0) {^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1668405Z ^[[36;1m  throw "AWS identity check failed"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1668713Z ^[[36;1m}^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1685797Z shell: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE -command ". '{0}'"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1686255Z env:
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1686494Z   AWS_REGION: eu-south-2
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1686775Z   AWS_ACCOUNT_ID: 277140629979
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1687048Z   ECR_REPOSITORY: argus
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1687318Z ##[endgroup]
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.3629471Z Checking AWS identity...
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.2950876Z {
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.2951266Z     "UserId": "AIDAUBBW6NHN4AGV3CZWI",
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.2951708Z     "Account": "277140629979",
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.2960973Z     "Arn": "arn:aws:iam::277140629979:user/Terraform_user"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.2961231Z }
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4203346Z ##[group]Run $registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4203851Z ^[[36;1m$registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4204137Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4204314Z ^[[36;1mWrite-Host "Authenticating with ECR..."^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4204773Z ^[[36;1m$loginCommand = "aws ecr get-login-password --region $env:AWS_REGION | docker login --username AWS --password-stdin $registry"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4205167Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4205320Z ^[[36;1mcmd.exe /c $loginCommand^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4205503Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4205656Z ^[[36;1mif ($LASTEXITCODE -ne 0) {^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4205882Z ^[[36;1m  throw "ECR authentication failed"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4206105Z ^[[36;1m}^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4226494Z shell: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE -command ". '{0}'"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4226751Z env:
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4226904Z   AWS_REGION: eu-south-2
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4227054Z   AWS_ACCOUNT_ID: 277140629979
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4227208Z   ECR_REPOSITORY: argus
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4227342Z ##[endgroup]
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.6185543Z Authenticating with ECR...
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.7650567Z Login Succeeded
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8183938Z ##[group]Run $registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8184509Z ^[[36;1m$registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8184879Z ^[[36;1m$image = "{0}/{1}:{2}" -f $registry, $env:ECR_REPOSITORY, $env:GITHUB_SHA^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8185159Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8185330Z ^[[36;1mWrite-Host "Pulling image: $image"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8185562Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8185716Z ^[[36;1mdocker pull $image^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8185890Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8186034Z ^[[36;1mif ($LASTEXITCODE -ne 0) {^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8186294Z ^[[36;1m  throw "Failed to pull Argus image from ECR"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8186517Z ^[[36;1m}^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8210516Z shell: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE -command ". '{0}'"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8210856Z env:
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8210993Z   AWS_REGION: eu-south-2
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8211210Z   AWS_ACCOUNT_ID: 277140629979
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8211405Z   ECR_REPOSITORY: argus
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8211576Z ##[endgroup]
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.0429991Z Pulling image: 277140629979.dkr.ecr.eu-south-2.amazonaws.com/argus:dadae4965f767703921b0e6f2f4f08c8ea94be26
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.3219687Z dadae4965f767703921b0e6f2f4f08c8ea94be26: Pulling from argus
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5845972Z 40748add9f4f: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5846246Z 84eef83222bb: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5846447Z 80b9c2d0e69f: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5846673Z d8ff2d157126: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5846855Z 4289ee8df414: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5847028Z 8340e5a2241f: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5847209Z d17b166ebf3f: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5847373Z 2d40585714b5: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5847535Z 04f5b393feb1: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5847699Z e5b2be283cd9: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.6130909Z d8ff2d157126: Already exists
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.6131515Z 4289ee8df414: Already exists
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.6139148Z 40748add9f4f: Already exists
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.6140435Z 80b9c2d0e69f: Already exists
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.7132966Z 84eef83222bb: Download complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.7133283Z 2d40585714b5: Download complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.8116612Z d17b166ebf3f: Download complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.8118311Z e5b2be283cd9: Download complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:02.1114027Z c886fdec419d: Download complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:35.2118410Z 8340e5a2241f: Download complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:36.6179873Z 2d40585714b5: Pull complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:36.6186235Z d17b166ebf3f: Pull complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:36.6214568Z 8340e5a2241f: Pull complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:39.3119258Z 04f5b393feb1: Download complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6031846Z 84eef83222bb: Pull complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6038732Z e5b2be283cd9: Pull complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6050517Z 04f5b393feb1: Pull complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6050906Z Digest: sha256:20ab4643e761014dcd5d4878565f10527d2963ad8f2737a57455969130caf8f0
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6068583Z Status: Downloaded newer image for 277140629979.dkr.ecr.eu-south-2.amazonaws.com/argus:dadae4965f767703921b0e6f2f4f08c8ea94be26
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6069315Z 277140629979.dkr.ecr.eu-south-2.amazonaws.com/argus:dadae4965f767703921b0e6f2f4f08c8ea94be26
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6903823Z ##[group]Run $registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6904231Z ^[[36;1m$registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6905225Z ^[[36;1m$image = "{0}/{1}:{2}" -f $registry, $env:ECR_REPOSITORY, $env:GITHUB_SHA^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6905468Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6905666Z ^[[36;1m$envFile = 'C:\Terraform\WORKSPACE\Proyectos Github\Advanced\2. Project Argus\v2\.env'^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6905926Z ^[[36;1m$awsCredentials = "$env:USERPROFILE\.aws"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6906074Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6906254Z ^[[36;1m$existingContainer = docker ps -a --filter "name=^/argus-v2$" --format "{{.ID}}"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6906467Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6906568Z ^[[36;1mif ($existingContainer) {^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6906712Z ^[[36;1m  docker rm -f argus-v2^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6906830Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6906990Z ^[[36;1m  if ($LASTEXITCODE -ne 0) {^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6907170Z ^[[36;1m    throw "Could not remove existing Argus container"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6907338Z ^[[36;1m  }^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6907440Z ^[[36;1m}^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6907544Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6907638Z ^[[36;1mdocker run -d `^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6907754Z ^[[36;1m  --name argus-v2 `^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6907884Z ^[[36;1m  --restart unless-stopped `^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6908028Z ^[[36;1m  --env-file $envFile `^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6908157Z ^[[36;1m  -e AWS_PROFILE=default `^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6908328Z ^[[36;1m  -e AWS_SDK_LOAD_CONFIG=1 `^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6908615Z ^[[36;1m  --mount "type=bind,source=$awsCredentials,target=/home/argus/.aws,readonly" `^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6908880Z ^[[36;1m  $image^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6908978Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6909079Z ^[[36;1mif ($LASTEXITCODE -ne 0) {^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6909298Z ^[[36;1m  throw "Failed to start Argus container"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6909477Z ^[[36;1m}^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6935194Z shell: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE -command ". '{0}'"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6935438Z env:
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6935559Z   AWS_REGION: eu-south-2
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6935701Z   AWS_ACCOUNT_ID: 277140629979
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6935834Z   ECR_REPOSITORY: argus
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6935960Z ##[endgroup]
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:42.7438740Z argus-v2
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:42.8708626Z 32e4230e24967415c76aef5bad20eee95d11fe42800138e27b55add3f2e16f3d
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2130901Z ##[group]Run Start-Sleep -Seconds 5
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2131350Z ^[[36;1mStart-Sleep -Seconds 5^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2131635Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2132853Z ^[[36;1m$status = docker inspect --format '{{.State.Status}}' argus-v2^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2133265Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2133588Z ^[[36;1mif ($LASTEXITCODE -ne 0 -or $status -ne 'running') {^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2134013Z ^[[36;1m  docker logs --tail 50 argus-v2^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2134380Z ^[[36;1m  throw "Argus container is not running. Status: $status"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2134675Z ^[[36;1m}^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2134934Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2135127Z ^[[36;1mdocker ps --filter "name=^/argus-v2$"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2135475Z ^[[36;1mWrite-Host "Argus v2 successfully deployed locally"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2159887Z shell: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE -command ". '{0}'"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2160199Z env:
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2160382Z   AWS_REGION: eu-south-2
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2160538Z   AWS_ACCOUNT_ID: 277140629979
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2160701Z   ECR_REPOSITORY: argus
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2160866Z ##[endgroup]
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:48.6382224Z CONTAINER ID   IMAGE                                                                                          COMMAND            CREATED         STATUS         PORTS     NAMES
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:48.6382990Z 32e4230e2496   277140629979.dkr.ecr.eu-south-2.amazonaws.com/argus:dadae4965f767703921b0e6f2f4f08c8ea94be26   "python main.py"   6 seconds ago   Up 5 seconds             argus-v2
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:48.6479922Z Argus v2 successfully deployed locally
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:48.6907202Z Cleaning up orphan processes

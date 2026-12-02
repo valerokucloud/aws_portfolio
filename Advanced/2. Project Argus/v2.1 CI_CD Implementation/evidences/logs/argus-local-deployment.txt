@@ -1,0 +1,179 @@
+﻿Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	´╗┐2026-12-02T09:43:56.8482914Z Current runner version: '2.338.2'
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8492636Z Runner name: 'argus-windows-local'
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8493100Z Runner group name: 'Default'
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8493652Z Machine name: 'VALEROKUPC'
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8495686Z ##[group]GITHUB_TOKEN Permissions
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8497100Z Contents: read
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8497384Z Metadata: read
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8497655Z ##[endgroup]
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8498959Z Secret source: Actions
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8499410Z Cache mode: write
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8499812Z Prepare workflow directory
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8724008Z Prepare all required actions
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:56.8761446Z Complete job name: Deploy Argus v2 to local Docker Desktop
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7476575Z ##[group]Run $envFile = 'C:\Terraform\WORKSPACE\Proyectos Github\Advanced\2. Project Argus\v2\.env'
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7477550Z ^[[36;1m$envFile = 'C:\Terraform\WORKSPACE\Proyectos Github\Advanced\2. Project Argus\v2\.env'^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7478121Z ^[[36;1m$awsCredentials = "$env:USERPROFILE\.aws"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7478824Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7479230Z ^[[36;1mif (!(Test-Path $envFile)) {^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7479709Z ^[[36;1m  throw "Argus .env file not found: $envFile"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7480082Z ^[[36;1m}^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7480346Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7480635Z ^[[36;1mif (!(Test-Path $awsCredentials)) {^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7481087Z ^[[36;1m  throw "AWS credentials directory not found: $awsCredentials"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7481528Z ^[[36;1m}^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7481785Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7482073Z ^[[36;1mdocker info --format '{{.OSType}}'^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7507804Z shell: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE -command ". '{0}'"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7508470Z env:
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7508765Z   AWS_REGION: eu-south-2
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7509081Z   AWS_ACCOUNT_ID: 277140629979
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7509393Z   ECR_REPOSITORY: argus
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:57.7509699Z ##[endgroup]
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1323402Z linux
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1666625Z ##[group]Run Write-Host "Checking AWS identity..."
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1667151Z ^[[36;1mWrite-Host "Checking AWS identity..."^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1667554Z ^[[36;1maws sts get-caller-identity^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1667846Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1668084Z ^[[36;1mif ($LASTEXITCODE -ne 0) {^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1668405Z ^[[36;1m  throw "AWS identity check failed"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1668713Z ^[[36;1m}^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1685797Z shell: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE -command ". '{0}'"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1686255Z env:
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1686494Z   AWS_REGION: eu-south-2
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1686775Z   AWS_ACCOUNT_ID: 277140629979
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1687048Z   ECR_REPOSITORY: argus
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.1687318Z ##[endgroup]
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:58.3629471Z Checking AWS identity...
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.2950876Z {
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.2951266Z     "UserId": "AIDAUBBW6NHN4AGV3CZWI",
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.2951708Z     "Account": "277140629979",
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.2960973Z     "Arn": "arn:aws:iam::277140629979:user/Terraform_user"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.2961231Z }
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4203346Z ##[group]Run $registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4203851Z ^[[36;1m$registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4204137Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4204314Z ^[[36;1mWrite-Host "Authenticating with ECR..."^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4204773Z ^[[36;1m$loginCommand = "aws ecr get-login-password --region $env:AWS_REGION | docker login --username AWS --password-stdin $registry"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4205167Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4205320Z ^[[36;1mcmd.exe /c $loginCommand^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4205503Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4205656Z ^[[36;1mif ($LASTEXITCODE -ne 0) {^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4205882Z ^[[36;1m  throw "ECR authentication failed"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4206105Z ^[[36;1m}^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4226494Z shell: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE -command ". '{0}'"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4226751Z env:
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4226904Z   AWS_REGION: eu-south-2
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4227054Z   AWS_ACCOUNT_ID: 277140629979
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4227208Z   ECR_REPOSITORY: argus
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.4227342Z ##[endgroup]
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:43:59.6185543Z Authenticating with ECR...
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.7650567Z Login Succeeded
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8183938Z ##[group]Run $registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8184509Z ^[[36;1m$registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8184879Z ^[[36;1m$image = "{0}/{1}:{2}" -f $registry, $env:ECR_REPOSITORY, $env:GITHUB_SHA^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8185159Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8185330Z ^[[36;1mWrite-Host "Pulling image: $image"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8185562Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8185716Z ^[[36;1mdocker pull $image^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8185890Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8186034Z ^[[36;1mif ($LASTEXITCODE -ne 0) {^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8186294Z ^[[36;1m  throw "Failed to pull Argus image from ECR"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8186517Z ^[[36;1m}^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8210516Z shell: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE -command ". '{0}'"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8210856Z env:
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8210993Z   AWS_REGION: eu-south-2
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8211210Z   AWS_ACCOUNT_ID: 277140629979
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8211405Z   ECR_REPOSITORY: argus
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:00.8211576Z ##[endgroup]
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.0429991Z Pulling image: 277140629979.dkr.ecr.eu-south-2.amazonaws.com/argus:dadae4965f767703921b0e6f2f4f08c8ea94be26
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.3219687Z dadae4965f767703921b0e6f2f4f08c8ea94be26: Pulling from argus
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5845972Z 40748add9f4f: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5846246Z 84eef83222bb: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5846447Z 80b9c2d0e69f: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5846673Z d8ff2d157126: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5846855Z 4289ee8df414: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5847028Z 8340e5a2241f: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5847209Z d17b166ebf3f: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5847373Z 2d40585714b5: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5847535Z 04f5b393feb1: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.5847699Z e5b2be283cd9: Pulling fs layer
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.6130909Z d8ff2d157126: Already exists
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.6131515Z 4289ee8df414: Already exists
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.6139148Z 40748add9f4f: Already exists
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.6140435Z 80b9c2d0e69f: Already exists
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.7132966Z 84eef83222bb: Download complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.7133283Z 2d40585714b5: Download complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.8116612Z d17b166ebf3f: Download complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:01.8118311Z e5b2be283cd9: Download complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:02.1114027Z c886fdec419d: Download complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:35.2118410Z 8340e5a2241f: Download complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:36.6179873Z 2d40585714b5: Pull complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:36.6186235Z d17b166ebf3f: Pull complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:36.6214568Z 8340e5a2241f: Pull complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:39.3119258Z 04f5b393feb1: Download complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6031846Z 84eef83222bb: Pull complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6038732Z e5b2be283cd9: Pull complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6050517Z 04f5b393feb1: Pull complete
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6050906Z Digest: sha256:20ab4643e761014dcd5d4878565f10527d2963ad8f2737a57455969130caf8f0
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6068583Z Status: Downloaded newer image for 277140629979.dkr.ecr.eu-south-2.amazonaws.com/argus:dadae4965f767703921b0e6f2f4f08c8ea94be26
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6069315Z 277140629979.dkr.ecr.eu-south-2.amazonaws.com/argus:dadae4965f767703921b0e6f2f4f08c8ea94be26
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6903823Z ##[group]Run $registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6904231Z ^[[36;1m$registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6905225Z ^[[36;1m$image = "{0}/{1}:{2}" -f $registry, $env:ECR_REPOSITORY, $env:GITHUB_SHA^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6905468Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6905666Z ^[[36;1m$envFile = 'C:\Terraform\WORKSPACE\Proyectos Github\Advanced\2. Project Argus\v2\.env'^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6905926Z ^[[36;1m$awsCredentials = "$env:USERPROFILE\.aws"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6906074Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6906254Z ^[[36;1m$existingContainer = docker ps -a --filter "name=^/argus-v2$" --format "{{.ID}}"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6906467Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6906568Z ^[[36;1mif ($existingContainer) {^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6906712Z ^[[36;1m  docker rm -f argus-v2^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6906830Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6906990Z ^[[36;1m  if ($LASTEXITCODE -ne 0) {^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6907170Z ^[[36;1m    throw "Could not remove existing Argus container"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6907338Z ^[[36;1m  }^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6907440Z ^[[36;1m}^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6907544Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6907638Z ^[[36;1mdocker run -d `^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6907754Z ^[[36;1m  --name argus-v2 `^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6907884Z ^[[36;1m  --restart unless-stopped `^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6908028Z ^[[36;1m  --env-file $envFile `^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6908157Z ^[[36;1m  -e AWS_PROFILE=default `^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6908328Z ^[[36;1m  -e AWS_SDK_LOAD_CONFIG=1 `^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6908615Z ^[[36;1m  --mount "type=bind,source=$awsCredentials,target=/home/argus/.aws,readonly" `^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6908880Z ^[[36;1m  $image^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6908978Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6909079Z ^[[36;1mif ($LASTEXITCODE -ne 0) {^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6909298Z ^[[36;1m  throw "Failed to start Argus container"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6909477Z ^[[36;1m}^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6935194Z shell: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE -command ". '{0}'"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6935438Z env:
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6935559Z   AWS_REGION: eu-south-2
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6935701Z   AWS_ACCOUNT_ID: 277140629979
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6935834Z   ECR_REPOSITORY: argus
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:41.6935960Z ##[endgroup]
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:42.7438740Z argus-v2
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:42.8708626Z 32e4230e24967415c76aef5bad20eee95d11fe42800138e27b55add3f2e16f3d
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2130901Z ##[group]Run Start-Sleep -Seconds 5
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2131350Z ^[[36;1mStart-Sleep -Seconds 5^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2131635Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2132853Z ^[[36;1m$status = docker inspect --format '{{.State.Status}}' argus-v2^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2133265Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2133588Z ^[[36;1mif ($LASTEXITCODE -ne 0 -or $status -ne 'running') {^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2134013Z ^[[36;1m  docker logs --tail 50 argus-v2^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2134380Z ^[[36;1m  throw "Argus container is not running. Status: $status"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2134675Z ^[[36;1m}^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2134934Z ^[[36;1m^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2135127Z ^[[36;1mdocker ps --filter "name=^/argus-v2$"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2135475Z ^[[36;1mWrite-Host "Argus v2 successfully deployed locally"^[[0m
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2159887Z shell: C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.EXE -command ". '{0}'"
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2160199Z env:
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2160382Z   AWS_REGION: eu-south-2
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2160538Z   AWS_ACCOUNT_ID: 277140629979
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2160701Z   ECR_REPOSITORY: argus
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:43.2160866Z ##[endgroup]
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:48.6382224Z CONTAINER ID   IMAGE                                                                                          COMMAND            CREATED         STATUS         PORTS     NAMES
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:48.6382990Z 32e4230e2496   277140629979.dkr.ecr.eu-south-2.amazonaws.com/argus:dadae4965f767703921b0e6f2f4f08c8ea94be26   "python main.py"   6 seconds ago   Up 5 seconds             argus-v2
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:48.6479922Z Argus v2 successfully deployed locally
+Deploy Argus v2 to local Docker Desktop	UNKNOWN STEP	2026-12-02T09:44:48.6907202Z Cleaning up orphan processes
