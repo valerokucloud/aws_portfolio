@@ -1,5 +1,5 @@
 
-name: Argus v2 - CI/CD to ECR
+name: Argus v2 - CI/CD to ECR and Local Docker
 
 on:
   push:
@@ -71,5 +71,99 @@ jobs:
           docker push "$ECR_REGISTRY/$ECR_REPOSITORY:latest"
           docker push "$ECR_REGISTRY/$ECR_REPOSITORY:$GITHUB_SHA"
 
-      - name: CI/CD completed
-        run: echo "Argus v2 validation and pipeline completed successfully"
+      - name: CI validation and ECR publishing completed
+        run: echo "Argus v2 validation and ECR publishing completed successfully"
+
+  deploy-local:
+    name: Deploy Argus v2 to local Docker Desktop
+    needs: build-and-publish
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: [self-hosted, Windows, X64, argus-local]
+
+    steps:
+      - name: Verify local configuration
+        shell: pwsh
+        run: |
+          $envFile = 'C:\Terraform\WORKSPACE\Proyectos Github\Advanced\2. Project Argus\v2\.env'
+          $awsCredentials = "$env:USERPROFILE\.aws"
+
+          if (!(Test-Path $envFile)) {
+            throw "Argus .env file not found: $envFile"
+          }
+
+          if (!(Test-Path $awsCredentials)) {
+            throw "AWS credentials directory not found: $awsCredentials"
+          }
+
+          docker info --format '{{.OSType}}'
+
+      - name: Login to Amazon ECR
+        shell: pwsh
+        run: |
+          $registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"
+
+          aws ecr get-login-password --region $env:AWS_REGION |
+            docker login --username AWS --password-stdin $registry
+
+          if ($LASTEXITCODE -ne 0) {
+            throw "ECR authentication failed"
+          }
+
+      - name: Pull published image
+        shell: pwsh
+        run: |
+          $registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"
+          $image = "$registry/$env:ECR_REPOSITORY:$env:GITHUB_SHA"
+
+          docker pull $image
+
+          if ($LASTEXITCODE -ne 0) {
+            throw "Failed to pull Argus image from ECR"
+          }
+
+      - name: Replace local Argus container
+        shell: pwsh
+        run: |
+          $registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"
+          $image = "$registry/$env:ECR_REPOSITORY:$env:GITHUB_SHA"
+
+          $envFile = 'C:\Terraform\WORKSPACE\Proyectos Github\Advanced\2. Project Argus\v2\.env'
+          $awsCredentials = "$env:USERPROFILE\.aws"
+
+          $existingContainer = docker ps -a --filter "name=^/argus-v2$" --format "{{.ID}}"
+
+          if ($existingContainer) {
+            docker rm -f argus-v2
+
+            if ($LASTEXITCODE -ne 0) {
+              throw "Could not remove existing Argus container"
+            }
+          }
+
+          docker run -d `
+            --name argus-v2 `
+            --restart unless-stopped `
+            --env-file $envFile `
+            -e AWS_PROFILE=default `
+            -e AWS_SDK_LOAD_CONFIG=1 `
+            --mount "type=bind,source=$awsCredentials,target=/home/argus/.aws,readonly" `
+            $image
+
+          if ($LASTEXITCODE -ne 0) {
+            throw "Failed to start Argus container"
+          }
+
+      - name: Verify Argus deployment
+        shell: pwsh
+        run: |
+          Start-Sleep -Seconds 5
+
+          $status = docker inspect --format '{{.State.Status}}' argus-v2
+
+          if ($LASTEXITCODE -ne 0 -or $status -ne 'running') {
+            docker logs --tail 50 argus-v2
+            throw "Argus container is not running. Status: $status"
+          }
+
+          docker ps --filter "name=^/argus-v2$"
+          Write-Host "Argus v2 successfully deployed locally"
