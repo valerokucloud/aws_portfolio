@@ -97,13 +97,25 @@ jobs:
 
           docker info --format '{{.OSType}}'
 
+      - name: Check AWS identity
+        shell: powershell
+        run: |
+          Write-Host "Checking AWS identity..."
+          aws sts get-caller-identity
+
+          if ($LASTEXITCODE -ne 0) {
+            throw "AWS identity check failed"
+          }
+
       - name: Login to Amazon ECR
         shell: powershell
         run: |
           $registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"
 
-          aws ecr get-login-password --region $env:AWS_REGION |
-            docker login --username AWS --password-stdin $registry
+          Write-Host "Authenticating with ECR..."
+          $loginCommand = "aws ecr get-login-password --region $env:AWS_REGION | docker login --username AWS --password-stdin $registry"
+
+          cmd.exe /c $loginCommand
 
           if ($LASTEXITCODE -ne 0) {
             throw "ECR authentication failed"
