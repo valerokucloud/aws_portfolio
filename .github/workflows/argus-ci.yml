@@ -125,7 +125,9 @@ jobs:
         shell: powershell
         run: |
           $registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"
-          $image = "$registry/$env:ECR_REPOSITORY:$env:GITHUB_SHA"
+          $image = "{0}/{1}:{2}" -f $registry, $env:ECR_REPOSITORY, $env:GITHUB_SHA
+
+          Write-Host "Pulling image: $image"
 
           docker pull $image
 
@@ -137,7 +139,7 @@ jobs:
         shell: powershell
         run: |
           $registry = "$env:AWS_ACCOUNT_ID.dkr.ecr.$env:AWS_REGION.amazonaws.com"
-          $image = "$registry/$env:ECR_REPOSITORY:$env:GITHUB_SHA"
+          $image = "{0}/{1}:{2}" -f $registry, $env:ECR_REPOSITORY, $env:GITHUB_SHA
 
           $envFile = 'C:\Terraform\WORKSPACE\Proyectos Github\Advanced\2. Project Argus\v2\.env'
           $awsCredentials = "$env:USERPROFILE\.aws"
