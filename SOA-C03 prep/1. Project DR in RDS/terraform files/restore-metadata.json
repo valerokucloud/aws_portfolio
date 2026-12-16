@@ -1,0 +1,23 @@
+{
+    "AllocatedStorage":  "20",
+    "AutoMinorVersionUpgrade":  "true",
+    "CopyTagsToSnapshot":  "true",
+    "DBInstanceClass":  "db.t3.micro",
+    "DBInstanceIdentifier":  "aws-dr-testing-lab-postgres-dr",
+    "DBParameterGroupName":  "default.postgres18",
+    "DBSubnetGroupName":  "aws-dr-testing-lab-dr-db-subnets",
+    "DeletionProtection":  "false",
+    "EnableCloudwatchLogsExports":  "[]",
+    "EnableIAMDatabaseAuthentication":  "false",
+    "Engine":  "postgres",
+    "IOPS":  "3000",
+    "InformationalOnly:EngineVersion":  "18.3",
+    "LicenseModel":  "postgresql-license",
+    "MultiAZ":  "false",
+    "OptionGroupName":  "default:postgres-18",
+    "Port":  "5432",
+    "ProcessorFeatures":  "[]",
+    "PubliclyAccessible":  "false",
+    "StorageType":  "gp3",
+    "VpcSecurityGroupIds":  "[\"sg-047bda4f054b36d77\"]"
+}
